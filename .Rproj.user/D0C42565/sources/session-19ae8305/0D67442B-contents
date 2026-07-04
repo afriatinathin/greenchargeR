@@ -1,0 +1,23 @@
+---
+title: "README"
+output: html_document
+---
+
+# greenchargeR
+
+Package `greenchargeR` digunakan untuk membantu analisis operasional PT Green Charge Indonesia.
+
+Package ini memiliki tiga fungsi utama:
+
+1. `hitung_kpi()` untuk menghitung KPI bulanan.
+2. `hitung_pemanfaatan_stasiun()` untuk menghitung pemanfaatan stasiun pengisian.
+3. `prediksi_energi()` untuk memprediksi kebutuhan energi bulan berikutnya.
+
+## Contoh Penggunaan
+
+```{r}
+library(greenchargeR)
+
+hitung_kpi(transaksi, "2026-01")
+hitung_pemanfaatan_stasiun(transaksi, data_stasiun, "2026-01")
+prediksi_energi(transaksi, "2026-01")

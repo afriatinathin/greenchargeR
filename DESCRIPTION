@@ -1,0 +1,13 @@
+Package: greenchargeR
+Type: Package
+Title: Analisis Operasional PT Green Charge Indonesia
+Version: 0.1.0
+Author: Tim Operasional
+Maintainer: Tim Operasional <24611039@students.uii.ac.id>
+Description: Package ini menyediakan fungsi untuk menghitung KPI, tingkat pemanfaatan stasiun, dan prediksi kebutuhan energi pada sistem pengisian kendaraan listrik PT Green Charge Indonesia.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+    dplyr
+Config/roxygen2/version: 8.0.0
